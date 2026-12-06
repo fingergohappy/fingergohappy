@@ -34,7 +34,6 @@
 | [**pix**](https://github.com/fingergohappy/pix) | `TypeScript` | Cross-platform shared multi-agent image gallery server (zero runtime deps, SSE, CLI + Agent Skill) |
 | [**agent-browser**](https://github.com/fingergohappy/agent-browser) | `JavaScript` | Shared persistent Chrome + lightweight Playwright CDP daemon, CLI & Agent Skill |
 | [**agent-remote**](https://github.com/fingergohappy/agent-remote) | `TypeScript` | Remote-control tmux coding agents from your phone via Telegram Bot |
-| [**ask-hermes-mcp**](https://github.com/fingergohappy/ask-hermes-mcp) | `TypeScript` | Stdio MCP bridge connecting Codex & Claude Code to a local Hermes Agent |
 
 ### Terminal, Neovim & DevTools
 
